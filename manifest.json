@@ -1,19 +1,19 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
-  "changelog": "Blu-ray .m2ts files play. A short network drop no longer stops an online film. IEC 61937 option for AC3 when sound lags on a soundbar. Clearer error messages. VPN hint in Sources.",
+  "versionCode": 13,
+  "versionName": "0.13",
+  "changelog": "Air mouse and mouse clicks. A picture next to a video becomes its cover. Dolby Vision with HDR10+ no longer black on Fire TV. Instant rewind up to 30 s. Track languages shown.",
   "apks": {
     "armeabi-v7a": {
-      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.12/viy-0.12-armeabi-v7a.apk",
-      "sha256": "eb88140ad7d712e6f12e29105973b1f92c058978af6ccd5d604765da71bcafce"
+      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.13/viy-0.13-armeabi-v7a.apk",
+      "sha256": "6a0c4340a704595bf76d03c6fd74ad8cc74e846bdd9bdfcd0f873c3c4ab3d27b"
     },
     "arm64-v8a": {
-      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.12/viy-0.12-arm64-v8a.apk",
-      "sha256": "598be3a7e79555e32e790ec53df1d8965b276c470f74815bca9d3f512e8db232"
+      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.13/viy-0.13-arm64-v8a.apk",
+      "sha256": "8e0f8b2692bec16935d4c05c92413e50a986d34d1ae7c6c5031227e64ef46c13"
     },
     "x86_64": {
-      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.12/viy-0.12-x86_64.apk",
-      "sha256": "9ab2f8193351e2e34185f686fe479100e9aa21a4bf782236df10d7de2c90a07d"
+      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.13/viy-0.13-x86_64.apk",
+      "sha256": "4d7decdc66483ec5cdcfe0d3410223065afec294b4ae49f92f177b533b19a4de"
     }
   }
 }
