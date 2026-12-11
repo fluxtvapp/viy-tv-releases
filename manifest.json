@@ -1,19 +1,19 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13",
-  "changelog": "Air mouse and mouse clicks. A picture next to a video becomes its cover. Dolby Vision with HDR10+ no longer black on Fire TV. Instant rewind up to 30 s. Track languages shown.",
+  "versionCode": 14,
+  "versionName": "0.14",
+  "changelog": "Online 4K streams with huge segments no longer crash. Films of a vanished library folder are dimmed, with retry or remove. An episode left on its credits is watched in Flux and Lampa too.",
   "apks": {
     "armeabi-v7a": {
-      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.13/viy-0.13-armeabi-v7a.apk",
-      "sha256": "6a0c4340a704595bf76d03c6fd74ad8cc74e846bdd9bdfcd0f873c3c4ab3d27b"
+      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.14/viy-0.14-armeabi-v7a.apk",
+      "sha256": "62392179979f5758a3cb52e608bc47bed0bf864fdcc6475af407c3f07f13f7c9"
     },
     "arm64-v8a": {
-      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.13/viy-0.13-arm64-v8a.apk",
-      "sha256": "8e0f8b2692bec16935d4c05c92413e50a986d34d1ae7c6c5031227e64ef46c13"
+      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.14/viy-0.14-arm64-v8a.apk",
+      "sha256": "4c27afdbe0ed52295b86f77e2d1f3b59cd3cff530f879776a9bd699c2f179656"
     },
     "x86_64": {
-      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.13/viy-0.13-x86_64.apk",
-      "sha256": "4d7decdc66483ec5cdcfe0d3410223065afec294b4ae49f92f177b533b19a4de"
+      "url": "https://github.com/fluxtvapp/viy-tv-releases/releases/download/0.14/viy-0.14-x86_64.apk",
+      "sha256": "26be136882988f03109b8842701fa07b40034f07f6dc46584b90f0f3e78e1f49"
     }
   }
 }
